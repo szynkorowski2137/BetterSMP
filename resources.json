@@ -1,0 +1,16 @@
+{
+  "mods": [
+    "https://cdn.modrinth.com/data/AtB5mHky/versions/K1Qp2Cga/watut-fabric-1.21.4-1.2.5.jar",
+    "https://cdn.modrinth.com/data/rLLJ1OZM/versions/kGU8LxQf/coroutil-fabric-1.21.4-1.3.8.jar",
+    "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar",
+    "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar",
+    "https://cdn.modrinth.com/data/9eGKb6K1/versions/1U3a2v2o/voicechat-fabric-1.21.4-2.6.12.jar",
+    "https://cdn.modrinth.com/data/qyVF9oeo/versions/NspcVzoa/sound-physics-remastered-fabric-1.21.4-1.4.10.jar"
+  ],
+  "resourcepacks": [
+    "https://cdn.modrinth.com/data/w0TnApzs/versions/udNOzIw2/Faithful%2032x%20-%201.21.4.zip"
+  ],
+  "shaderpacks": [
+    "https://cdn.modrinth.com/data/EpQFjzrQ/versions/syqezVYV/Solas%20Shader%20V3.4.zip"
+  ]
+}
