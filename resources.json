@@ -1,52 +1,44 @@
 {
-  "sync_version": 4,
+  "sync_version": 3,
   "sync": [
     {
       "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/K1Qp2Cga/watut-fabric-1.21.4-1.2.5.jar",
       "name": "Watut",
-      "version": "1.2.5",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/kGU8LxQf/coroutil-fabric-1.21.4-1.3.8.jar",
       "name": "CoroUtil",
-      "version": "1.3.8",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar",
       "name": "Iris",
-      "version": "1.8.8",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar",
       "name": "Sodium",
-      "version": "0.6.13",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1U3a2v2o/voicechat-fabric-1.21.4-2.6.12.jar",
       "name": "VoiceChat",
-      "version": "2.6.12",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/NspcVzoa/sound-physics-remastered-fabric-1.21.4-1.4.10.jar",
       "name": "Sound Physics Remastered",
-      "version": "1.4.10",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/w0TnApzs/versions/udNOzIw2/Faithful%2032x%20-%201.21.4.zip",
       "name": "Faithful 32x",
-      "version": "1.21.4",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/syqezVYV/Solas%20Shader%20V3.4.zip",
       "name": "Solas Shader V3.4",
-      "version": "3.4",
       "type": "shaderpack"
     }
   ]
